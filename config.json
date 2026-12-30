@@ -1,0 +1,10 @@
+{
+  "server": "http://127.0.0.1:8090",
+  "kiwixServe": "kiwix/kiwix-serve.exe",
+  "zimFolder": "zim",
+  "books": [],
+  "maxChars": 600,
+  "maxCharsHowTo": 1100,
+  "maxArticles": 2,
+  "log": true
+}

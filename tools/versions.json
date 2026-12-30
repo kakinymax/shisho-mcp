@@ -1,0 +1,8 @@
+{
+  "確認日": "2026-12-31",
+  "zim": {"file":"wikipedia_ja_all_nopic_2026-12.zim","bytes":17972359273,"sha256":"1b151c7b5c75f55828fa625576c6ecb561155c02941b5e3f30b0ba05401cd04c"},
+  "kiwix": {"version":"4.0.0","path":"/release/kiwix-tools/kiwix-tools_win-x86_64-4.0.0.zip","zipSha256":"cb825b9207b59932787901fed21f9dae3af0aaef98e61d3dfba27d8f98bad168","serveSha256":"58d961f8d0e772edd88a6c894a6b82fc1051d87a6791633e22bae47084ad2335"},
+  "node": {"version":"v26.15.1","from":"LM Studio 付属（%USERPROFILE%/.lmstudio/.internal/utils/node.exe）の写し"},
+  "model": {"name":"google/gemma-4-12b-qat","from":"LM Studio の一覧から入れる","context":4096,"think":false},
+  "lmStudio": "0.4.32"
+}

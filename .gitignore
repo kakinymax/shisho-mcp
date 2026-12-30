@@ -1,0 +1,21 @@
+# 載せてよいものだけを名指しする。ここに足さない限り、新しいファイルは載らない
+/*
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/address.mjs
+!/CLAUDE.md
+!/LICENSE
+!/README.md
+!/config.json
+!/core.mjs
+!/server.mjs
+!/setup.cmd
+!/system-prompt.txt
+!/tests/
+!/tools/
+/tests/*.json
+*.log
+*.exe
+*.zip
+.env*

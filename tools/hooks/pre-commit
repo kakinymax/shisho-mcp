@@ -1,0 +1,4 @@
+#!/bin/sh
+# 保存（commit）の前に必ず検査する。通らなければ保存されない
+cd "$(git rev-parse --show-toplevel)" || exit 1
+if [ -x ./node.exe ]; then exec ./node.exe tools/check.mjs; else exec node tools/check.mjs; fi
